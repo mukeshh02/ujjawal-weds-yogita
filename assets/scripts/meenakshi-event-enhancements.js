@@ -1,15 +1,33 @@
 (() => {
   function cleanup() {
-    const trailingSelectors = [
+    const removeSelectors = [
       '[data-framer-name="PAGE 7"]',
       '.framer-131l9v1',
       '.framer-s1eh8d',
       '[data-framer-name="ARTFUL INVITES DESIGN"]',
       '[data-framer-name*="Artful Invites" i]',
-      '.framer-drjap9-container'
+      '.framer-drjap9-container',
+      // RSVP and Instagram removal
+      '.framer-1i3op6x-container',
+      '[data-code-component-plugin-id="84d4c1"]',
+      '.framer-5l908n',
+      '[data-framer-name="RSVP "]',
+      '[data-framer-name*="Instagram" i]',
+      '[data-framer-name*="INSTAGRAM" i]',
+      '[data-framer-name="#"]',
+      '.framer-yj253c',
+      '.framer-1d48xr8',
+      '.framer-tnklm0',
+      '.framer-18lye30',
+      '.framer-e5uwtl',
+      '.framer-w59mt6',
+      '.framer-1vyytyo',
+      '.framer-jge3d',
+      '.framer-hfoqx5',
+      '[data-framer-name="Insta Gradient BG"]'
     ];
 
-    trailingSelectors.forEach(selector => {
+    removeSelectors.forEach(selector => {
       document.querySelectorAll(selector).forEach(el => {
         el.style.setProperty('display', 'none', 'important');
         el.style.setProperty('height', '0px', 'important');

@@ -121,3 +121,35 @@ html, body {
 [data-framer-name*="GROOM NAME"] p {
   letter-spacing: 0.08em !important;
 }
+
+
+/* ==========================================================================
+   Remove RSVP on WhatsApp Button & Instagram Button
+   ========================================================================== */
+.framer-1i3op6x-container,
+[data-code-component-plugin-id="84d4c1"],
+.framer-5l908n,
+[data-framer-name="RSVP "],
+[data-framer-name*="Instagram" i],
+[data-framer-name*="INSTAGRAM" i],
+[data-framer-name="#"],
+.framer-yj253c,
+.framer-1d48xr8,
+.framer-tnklm0,
+.framer-18lye30,
+.framer-e5uwtl,
+.framer-w59mt6,
+.framer-1vyytyo,
+.framer-jge3d,
+.framer-hfoqx5,
+[data-framer-name="Insta Gradient BG"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0px !important;
+  min-height: 0px !important;
+  margin: 0px !important;
+  padding: 0px !important;
+  overflow: hidden !important;
+}
