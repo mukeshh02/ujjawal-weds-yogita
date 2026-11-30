@@ -238,10 +238,11 @@
     var target = e.target;
     if (!target) return;
 
-    var isLocation = target.closest('#location') || 
+    var isLocation = target.closest('.wedding-cta-btn') ||
+                     target.closest('#location') || 
                      target.closest('[data-framer-name*="Google Maps" i]') || 
                      target.closest('[data-framer-name*="route" i]') ||
-                     /see the route|open the map|location/i.test(target.textContent);
+                     /see the route|open the map|view location/i.test(target.textContent);
 
     var isInstagram = target.closest('[data-framer-name*="Instagram" i]') ||
                       /instagram/i.test(target.textContent);
@@ -253,7 +254,7 @@
       if (isLocation) {
         e.preventDefault();
         e.stopPropagation();
-        window.open('https://maps.google.com/?q=JW+Marriott+Mussoorie', '_blank', 'noopener,noreferrer');
+        window.open('https://www.google.com/maps/search/Udayachal+Prangan+Rajnandgaon+CG/@21.0922581,81.0370982,17z?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D', '_blank', 'noopener,noreferrer');
         return false;
       }
       if (isInstagram) {
