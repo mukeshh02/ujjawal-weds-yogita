@@ -12,6 +12,10 @@
       hasInteracted = true;
       var audios = document.querySelectorAll('audio');
       audios.forEach(function(a) {
+        if (a && !a.getAttribute('src')) {
+          a.setAttribute('src', './assets/audio/mjZh3ISr0YDK01kdBZisCq18TDo.mp3');
+          a.load();
+        }
         if (a && a.paused && !a.muted && a.src) {
           a.play().catch(function() {});
         }

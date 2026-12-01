@@ -52,11 +52,28 @@ html, body {
   overflow-y: visible !important;
 }
 
+body {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  background-color: #ffffff !important;
+}
+
 #main, .framer-m7ulU {
   height: auto !important;
   min-height: 0 !important;
   max-height: none !important;
   overflow: visible !important;
+  margin: 0 auto !important;
+}
+
+#acp-brand-footer {
+  width: 100% !important;
+}
+
+.framer-fwz7u-container,
+.framer-fwz7u-container > div {
+  z-index: 100001 !important;
 }
 
 /* Fix Framer 14,000px+ fixed height container & #d6d6d6 grey background gap */
@@ -206,24 +223,43 @@ html, body {
 }
 
 @media (max-width: 809.98px) {
+  .framer-hofxkl-container > div {
+    border-radius: 76px 76px 24px 24px !important;
+    padding: 28px 18px 22px !important;
+  }
+  .framer-hofxkl-container > div > div > div > span:first-child {
+    font-size: 16px !important;
+    padding: 2px 28px 4px !important;
+    white-space: nowrap !important;
+  }
+  .framer-hofxkl-container h2 {
+    font-size: clamp(22px, 6vw, 28px) !important;
+    line-height: 1.08 !important;
+    max-width: 100% !important;
+    overflow-wrap: break-word !important;
+  }
+  .framer-hofxkl-container a {
+    position: relative !important;
+    z-index: 3 !important;
+  }
   [data-framer-name="OUR STORY"],
   .framer-1uflneh {
     top: 19% !important;
   }
   [data-framer-name="PARAGRAPH STORY"],
   .framer-1ffsb99 {
-    width: 54% !important;
-    max-width: 202px !important;
+    width: 50% !important;
+    max-width: 186px !important;
     height: auto !important;
     aspect-ratio: auto !important;
-    top: 30.2% !important;
+    top: 29.8% !important;
   }
   [data-framer-name="PARAGRAPH STORY"] p,
   .framer-1ffsb99 p {
-    --framer-font-size: 9.2px !important;
-    font-size: 9.2px !important;
-    --framer-line-height: 1.28 !important;
-    line-height: 1.28 !important;
+    --framer-font-size: 8.8px !important;
+    font-size: 8.8px !important;
+    --framer-line-height: 1.26 !important;
+    line-height: 1.26 !important;
     font-weight: 600 !important;
   }
 }
