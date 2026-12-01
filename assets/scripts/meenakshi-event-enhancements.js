@@ -32,7 +32,6 @@
         el.style.setProperty('display', 'none', 'important');
         el.style.setProperty('height', '0px', 'important');
         el.style.setProperty('visibility', 'hidden', 'important');
-        el.remove();
       });
     });
 
