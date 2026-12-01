@@ -1,0 +1,229 @@
+/* Selected event card only — Meenakshi temple palette and traditional type. */
+.framer-hofxkl-container > div {
+  border: 2px solid #d5a82f !important;
+  border-radius: 132px 132px 30px 30px !important;
+  background: linear-gradient(180deg, #fff8e8 0%, #fffdf7 54%, #f7e8c5 100%) !important;
+  box-shadow: 0 18px 42px rgba(24,54,117,.2), inset 0 0 0 7px #144c9c, inset 0 0 0 9px #e4b844 !important;
+  color: #50221d !important;
+  overflow: hidden !important;
+  padding-top: 34px !important;
+}
+.framer-hofxkl-container > div > div > div > span:first-child {
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+  padding: 2px 64px 4px !important;
+  box-sizing: border-box !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  color: #123f86 !important;
+}
+.framer-hofxkl-container > div::before,
+.framer-hofxkl-container > div::after {
+  position: absolute;
+  z-index: 8;
+  top: 18px;
+  color: #d19b1f;
+  font-size: 25px;
+  line-height: 1;
+  pointer-events: none;
+}
+.framer-hofxkl-container > div::before { content: "❦"; left: 24px; }
+.framer-hofxkl-container > div::after { content: "❦"; right: 24px; transform: scaleX(-1); }
+.framer-hofxkl-container h2 {
+  color: #6f211d !important;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -.025em !important;
+  line-height: .92 !important;
+}
+.framer-hofxkl-container p,
+.framer-hofxkl-container a,
+.framer-hofxkl-container button {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+}
+.framer-hofxkl-container p { color: #59382d !important; font-size: 17px !important; line-height: 1.35 !important; }
+.framer-hofxkl-container a { border-color: #d4a225 !important; background: #123f86 !important; color: #fff8df !important; }
+
+html, body {
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+}
+
+#main, .framer-m7ulU {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* Fix Framer 14,000px+ fixed height container & #d6d6d6 grey background gap */
+.framer-ji2yub {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  background-color: transparent !important;
+}
+
+/* Remove blank 7th slide, trailing Artful Invites slide, and watermark completely */
+[data-framer-name="PAGE 7"],
+.framer-131l9v1,
+[data-framer-name="ARTFUL INVITES DESIGN"],
+.framer-s1eh8d,
+[data-framer-name*="Artful Invites" i],
+.framer-drjap9-container {
+  display: none !important;
+  height: 0px !important;
+  min-height: 0px !important;
+  max-height: 0px !important;
+  margin: 0px !important;
+  padding: 0px !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+
+/* ==========================================================================
+   Ujjawal & Yogita Wedding — Royal Family & RSVP Enhancements
+   ========================================================================== */
+
+/* Golden Frame: keep strictly a single static couple photo, no slide/change */
+[data-framer-name="GOLDEN FRAME SKIDE"] img:not(:first-child) {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+[data-framer-name="GOLDEN FRAME SKIDE"] img {
+  opacity: 1 !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+
+/* Perfectly center Invite Tag Line with safe margins from side arches */
+[data-framer-name="INVITE TAG LINE"],
+.framer-1byyuno,
+.framer-1k8xm2k {
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+[data-framer-name="INVITE TAG LINE"] span,
+[data-framer-name="INVITE TAG LINE"] p {
+  font-size: 22px !important;
+}
+
+
+/* Bride & Groom names: open up letter-spacing so characters breathe elegantly */
+.framer-wuej87 h1,
+.framer-wuej87 p,
+.framer-wuej87 span,
+.framer-kjvwux h1,
+.framer-kjvwux p,
+.framer-kjvwux span,
+[data-framer-name="KIRAN"] h1,
+[data-framer-name="KIRAN"] p,
+[data-framer-name="YOGITA"] h1,
+[data-framer-name="YOGITA"] p,
+[data-framer-name*="GROOM NAME"] h1,
+[data-framer-name*="GROOM NAME"] p {
+  letter-spacing: 0.08em !important;
+}
+
+
+/* ==========================================================================
+   Remove RSVP on WhatsApp Button & Instagram Button
+   ========================================================================== */
+.framer-1i3op6x-container,
+[data-code-component-plugin-id="84d4c1"]:not(.framer-fwz7u-container),
+.framer-5l908n,
+[data-framer-name="RSVP "],
+[data-framer-name*="Instagram" i],
+[data-framer-name*="INSTAGRAM" i],
+[data-framer-name="#"],
+.framer-yj253c,
+.framer-1d48xr8,
+.framer-tnklm0,
+.framer-18lye30,
+.framer-e5uwtl,
+.framer-w59mt6,
+.framer-1vyytyo,
+.framer-jge3d,
+.framer-hfoqx5,
+[data-framer-name="Insta Gradient BG"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0px !important;
+  min-height: 0px !important;
+  margin: 0px !important;
+  padding: 0px !important;
+  overflow: hidden !important;
+}
+
+/* ==========================================================================
+   Our Story Heading & Paragraph Readability (Desktop & Mobile)
+   ========================================================================== */
+[data-framer-name="OUR STORY"],
+.framer-1uflneh {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+[data-framer-name="OUR STORY"] p,
+[data-framer-name="OUR STORY"] *,
+.framer-1uflneh p,
+.framer-1uflneh * {
+  --framer-text-color: #7a4b12 !important;
+  color: #7a4b12 !important;
+  -webkit-text-fill-color: #7a4b12 !important;
+}
+
+[data-framer-name="PARAGRAPH STORY"],
+.framer-1ffsb99 {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+[data-framer-name="PARAGRAPH STORY"] p:first-child,
+.framer-1ffsb99 p:first-child {
+  display: none !important;
+}
+[data-framer-name="PARAGRAPH STORY"] p,
+.framer-1ffsb99 p {
+  --framer-text-color: #2e0404 !important;
+  color: #2e0404 !important;
+  --framer-font-size: 19px !important;
+  font-size: 19px !important;
+  --framer-line-height: 1.48 !important;
+  line-height: 1.48 !important;
+  font-weight: 600 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 809.98px) {
+  [data-framer-name="OUR STORY"],
+  .framer-1uflneh {
+    top: 19% !important;
+  }
+  [data-framer-name="PARAGRAPH STORY"],
+  .framer-1ffsb99 {
+    width: 54% !important;
+    max-width: 202px !important;
+    height: auto !important;
+    aspect-ratio: auto !important;
+    top: 30.2% !important;
+  }
+  [data-framer-name="PARAGRAPH STORY"] p,
+  .framer-1ffsb99 p {
+    --framer-font-size: 9.2px !important;
+    font-size: 9.2px !important;
+    --framer-line-height: 1.28 !important;
+    line-height: 1.28 !important;
+    font-weight: 600 !important;
+  }
+}
